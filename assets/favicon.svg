@@ -1,28 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <!-- Rounded warm sand badge with deep jungle teal border -->
+  <defs>
+    <clipPath id="innerClip">
+      <rect x="4" y="4" width="56" height="56" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded deep jungle teal frame + warm sand background -->
   <rect x="2" y="2" width="60" height="60" rx="14" fill="#124540"/>
   <rect x="4" y="4" width="56" height="56" rx="12" fill="#faf7f2"/>
 
-  <!-- Warm golden sun behind palm -->
-  <circle cx="43" cy="21" r="11" fill="#f0be7a"/>
-  <circle cx="43" cy="21" r="7.5" fill="#e6b467"/>
+  <g clip-path="url(#innerClip)">
+    <!-- Warm golden sun behind palm -->
+    <circle cx="43" cy="21" r="11" fill="#f0be7a"/>
+    <circle cx="43" cy="21" r="7.5" fill="#e6b467"/>
 
-  <!-- Small coastal sand hill at base -->
-  <path d="M4 50 C18 44, 42 44, 60 52 L60 56 C60 58.2 58.2 60 56 60 L8 60 C5.8 60 4 58.2 4 56 Z" fill="#e5cdb3"/>
+    <!-- Small coastal sand hill at base -->
+    <path d="M2 50 C18 44, 42 44, 62 52 L62 62 L2 62 Z" fill="#e5cdb3"/>
 
-  <!-- Curved coconut palm trunk -->
-  <path d="M27 53 C28 42, 30 33, 33 24 L37 25 C34 34, 33 43, 33 53 Z" fill="#b45a38"/>
-  <path d="M27 53 C28 42, 30 33, 33 24 L35 24.5 C32 33.5, 30.5 42.5, 30 53 Z" fill="#d97a4a"/>
+    <!-- Curved coconut palm trunk -->
+    <path d="M27 54 C28 42, 30 33, 33 24 L37 25 C34 34, 33 43, 33 54 Z" fill="#b45a38"/>
+    <path d="M27 54 C28 42, 30 33, 33 24 L35 24.5 C32 33.5, 30.5 42.5, 30 54 Z" fill="#d97a4a"/>
 
-  <!-- Bold arching palm fronds (crisp even at 16x16px) -->
-  <path d="M34 24 C24 16, 14 16, 8 23 C17 21, 25 22, 34 24 Z" fill="#124540"/>
-  <path d="M34 24 C23 25, 14 31, 11 40 C20 33, 27 28, 34 24 Z" fill="#2b6e64"/>
-  <path d="M34 24 C28 13, 21 8, 13 8 C22 13, 28 18, 34 24 Z" fill="#4fa394"/>
-  <path d="M34 24 C43 15, 52 15, 57 22 C49 20, 42 21, 34 24 Z" fill="#124540"/>
-  <path d="M34 24 C44 25, 52 31, 54 40 C46 33, 40 28, 34 24 Z" fill="#2b6e64"/>
-  <path d="M34 24 C39 13, 46 9, 53 10 C45 14, 39 18, 34 24 Z" fill="#4fa394"/>
+    <!-- Bold arching palm fronds (crisp even at 16x16px) -->
+    <path d="M34 24 C24 16, 14 16, 8 23 C17 21, 25 22, 34 24 Z" fill="#124540"/>
+    <path d="M34 24 C23 25, 14 31, 11 40 C20 33, 27 28, 34 24 Z" fill="#2b6e64"/>
+    <path d="M34 24 C28 13, 21 8, 13 8 C22 13, 28 18, 34 24 Z" fill="#4fa394"/>
+    <path d="M34 24 C43 15, 52 15, 57 22 C49 20, 42 21, 34 24 Z" fill="#124540"/>
+    <path d="M34 24 C44 25, 52 31, 54 40 C46 33, 40 28, 34 24 Z" fill="#2b6e64"/>
+    <path d="M34 24 C39 13, 46 9, 53 10 C45 14, 39 18, 34 24 Z" fill="#4fa394"/>
 
-  <!-- Tiny coconuts -->
-  <circle cx="32" cy="27" r="2.4" fill="#7c452d"/>
-  <circle cx="36" cy="27.5" r="2.3" fill="#6b3a24"/>
+    <!-- Tiny coconuts -->
+    <circle cx="32" cy="27" r="2.4" fill="#7c452d"/>
+    <circle cx="36" cy="27.5" r="2.3" fill="#6b3a24"/>
+  </g>
 </svg>
